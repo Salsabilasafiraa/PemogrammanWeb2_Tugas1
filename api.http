@@ -1,0 +1,25 @@
+@baseUrl = http://localhost:3000
+
+### GET semua buku
+
+GET {{baseUrl}}/books
+
+### POST tambah buku
+POST {{baseUrl}}/books
+Content-Type: application/json
+
+{
+  "judul": "Harry Potter",
+  "penulis": "J.K Rowling"
+}
+
+### PUT update buku
+PUT {{baseUrl}}/books/1
+Content-Type: application/json
+
+{
+  "status": "dipinjam"
+}
+
+### DELETE buku
+DELETE {{baseUrl}}/books/1
